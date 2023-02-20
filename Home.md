@@ -5,7 +5,7 @@
 <br>
 ##### get list of reasons :
 | route  | Method |
-| ------------- |-------------|
+|------ |-----|
 | /api/v1/motifs-annulation-rdv/datatables | POST |
 
 `in case of searche use body parameters`
@@ -27,3 +27,5 @@
    "code":"7d6A6q1NgRqB5BwPwg3P3WdrEcJ08",
 }
 ```
+
+
