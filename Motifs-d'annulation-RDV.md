@@ -4,7 +4,7 @@
 
 <br>
 
-##### Obtenir la liste des raisons :
+### Obtenir la liste des raisons :
 
 | Route  | Method |
 |------ |-----|
@@ -20,7 +20,7 @@
 }
 ```
 
-##### Recherche Avancée :
+### Recherche Avancée :
 `en cas de recherche, utilisez la meme route précdence avec les paramètres du "body" suviant`
 
 **example** :
@@ -32,7 +32,7 @@
 }
 ```
 
-##### Ajouter un motifs d'annulation d'un rendez-vous :
+### Ajouter un motifs d'annulation d'un rendez-vous :
 
 | Route  | Method |
 |------ |-----|
@@ -47,7 +47,7 @@
 }
 ```
 
-##### Modifie un motifs d'annulation d'un rendez-vous :
+### Modifie un motifs d'annulation d'un rendez-vous :
 
 | Route  | Method |
 |------ |-----|
@@ -63,7 +63,7 @@
 }
 ```
 
-##### Supprimer un motifs d'annulation d'un rendez-vous :
+### Supprimer un motifs d'annulation d'un rendez-vous :
 
 | Route  | Method |
 |------ |-----|
