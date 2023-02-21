@@ -2,8 +2,7 @@
 For get all Nros:
 
  
-`GET  api/v1/nros/datatables
-`
+`GET  api/v1/nros/datatables`
 Example response:
 
 <pre style="background-color: #1c1c35;color:#fff;border-radius: 4px;padding: 10px;">
